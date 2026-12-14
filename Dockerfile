@@ -21,7 +21,7 @@ RUN npm install -g @anthropic-ai/claude-code
 COPY --from=ghcr.io/astral-sh/uv:latest /uv /uvx /bin/
 
 # 4. Utworzenie katalogu roboczego z uprawnieniami dla użytkownika 'node' (przed przełączeniem USER)
-RUN mkdir -p /workspace && chown node:node /workspace
+RUN mkdir -p /workspace /home/node/.claude && chown -R node:node /workspace /home/node
 
 # 5. Przejście na nieuprzywilejowanego użytkownika 'node' (UID 1000)
 USER node
