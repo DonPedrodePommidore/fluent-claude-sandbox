@@ -1,0 +1,7 @@
+**/.venv
+**/__pycache__
+**/*.pyc
+.git
+workspace/*.cas.h5
+workspace/*.dat.h5
+workspace/*.msh*

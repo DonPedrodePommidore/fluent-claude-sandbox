@@ -1,0 +1,19 @@
+services:
+  claude-pyansys:
+    build: .
+    stdin_open: true
+    tty: true
+    environment:
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      - FLUENT_HOST=host.docker.internal
+      - FLUENT_PORT=50055
+    volumes:
+      # Fizyczna izolacja: kontener widzi wyłącznie podkatalog ./workspace
+      - ./workspace:/workspace
+      # Trwały wolumen na autoryzację Claude Code (żeby nie logować się przy każdym starcie)
+      - claude-config:/home/node/.claude
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+volumes:
+  claude-config:
