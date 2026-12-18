@@ -5,9 +5,9 @@ import sys
 from pathlib import Path
 
 import ansys.fluent.core as pyfluent
-from mcp.server.fastmcp import FastMCP
+from mcp.server.mcpserver import MCPServer
 
-mcp = FastMCP("pyansys-fluent")
+mcp = MCPServer("pyansys-fluent")
 
 SERVER_INFO_PATH = Path(os.environ.get("FLUENT_SERVER_INFO", "/workspace/sim/server_info.txt"))
 CERTS_DIR = os.environ.get("FLUENT_CERTS_DIR", "/workspace/certs")
