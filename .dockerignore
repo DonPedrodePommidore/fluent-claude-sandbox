@@ -6,3 +6,4 @@
 workspace/sim
 **/server_info.txt
 workspace/.claude
+workspace/certs

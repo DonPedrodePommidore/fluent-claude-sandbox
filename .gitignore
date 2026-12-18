@@ -12,3 +12,5 @@
 # Ciężkie pliki geometrii, siatek i wyników Ansys Fluent
 workspace/*
 !workspace/.gitkeep
+
+workspace/certs
