@@ -1,6 +1,12 @@
 # Sekrety i zmienne środowiskowe
 .env
 
+# Certyfikaty i klucze prywatne TLS
+workspace/certs/
+
+# Lokalne ustawienia sesji Claude Code
+workspace/.claude/
+
 # Tymczasowe pliki połączenia gRPC z Fluentem
 **/server_info.txt
 
@@ -9,8 +15,18 @@
 **/__pycache__/
 **/*.pyc
 
-# Ciężkie pliki geometrii, siatek i wyników Ansys Fluent
-workspace/*
-!workspace/.gitkeep
+# Katalog symulacji (ignoruj zawartość, zachowaj sam folder przez .gitkeep)
+workspace/sim/*
+!workspace/sim/.gitkeep
 
-workspace/certs
+# Dodatkowa blokada ciężkich plików CFD zapisanych przypadkiem poza folderem sim/
+*.cas
+*.cas.h5
+*.cas.gz
+*.dat
+*.dat.h5
+*.dat.gz
+*.msh
+*.msh.h5
+*.msh.gz
+*.trn

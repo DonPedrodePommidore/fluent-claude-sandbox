@@ -7,3 +7,13 @@ workspace/sim
 **/server_info.txt
 workspace/.claude
 workspace/certs
+*.cas
+*.cas.h5
+*.cas.gz
+*.dat
+*.dat.h5
+*.dat.gz
+*.msh
+*.msh.h5
+*.msh.gz
+*.trn
