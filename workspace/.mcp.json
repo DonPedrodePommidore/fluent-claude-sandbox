@@ -1,11 +1,12 @@
 {
   "mcpServers": {
     "pyansys-fluent": {
-      "command": "python",
+      "command": "/home/node/.venv/bin/python",
       "args": ["/workspace/mcp_fluent_server.py"],
       "env": {
         "FLUENT_HOST": "host.docker.internal",
-        "FLUENT_PORT": "50055"
+        "FLUENT_SERVER_INFO": "/workspace/sim/server_info.txt",
+        "FLUENT_SIM_DIR": "/workspace/sim"
       }
     }
   }

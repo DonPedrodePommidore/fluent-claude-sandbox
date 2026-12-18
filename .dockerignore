@@ -2,6 +2,7 @@
 **/__pycache__
 **/*.pyc
 .git
-workspace/*.cas.h5
-workspace/*.dat.h5
-workspace/*.msh*
+.env
+workspace/sim
+**/server_info.txt
+workspace/.claude

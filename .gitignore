@@ -10,13 +10,5 @@
 **/*.pyc
 
 # Ciężkie pliki geometrii, siatek i wyników Ansys Fluent
-workspace/*.cas
-workspace/*.cas.h5
-workspace/*.cas.gz
-workspace/*.dat
-workspace/*.dat.h5
-workspace/*.dat.gz
-workspace/*.msh
-workspace/*.msh.h5
-workspace/*.msh.gz
-workspace/*.trn
+workspace/*
+!workspace/.gitkeep
